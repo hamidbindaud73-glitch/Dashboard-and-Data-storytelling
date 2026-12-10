@@ -1,0 +1,3 @@
+Streamlit>=1.40,<2
+pandas==2.2.3
+plotly==6.5.2
